@@ -1,5 +1,8 @@
 <div align="center">
 
+[![](/profile/Aetherfall.jpeg)](https://github.com/Shovelchick/Aetherfall)
+
+---
 [![](/profile/GloomAndGlitter.jpeg)](https://github.com/Shovelchick/GloomAndGlitter)
 
 ---
